@@ -1,0 +1,26 @@
+streamlit==1.31.0
+python-dotenv==1.0.0
+
+# LangChain
+langchain==0.1.9
+langchain-core==0.1.23
+langchain-community==0.0.20
+langchain-google-genai==0.0.11
+
+# LangSmith for tracing and evaluation
+langsmith==0.0.87
+
+# Vector store and document processing
+faiss-cpu>=1.9.0
+pypdf==4.0.1
+
+# Google Generative AI
+google-generativeai==0.3.2
+
+# Utilities
+requests==2.31.0
+beautifulsoup4==4.12.3
+lxml==5.1.0
+
+# Evaluation (Optional but recommended)
+openai==1.12.0  # For LangChain QA evaluator (optional)
